@@ -1,0 +1,94 @@
+/* Palet Warna Loppy: Pink Pastel (#FFD1DC), Cream (#FFF9E3), Soft Blue (#B2E2F2) */
+
+body {
+    background-color: #FFD1DC; /* Latar belakang pink lembut */
+    font-family: 'Quicksand', sans-serif;
+    color: #5D5D5D;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #ffffff;
+    width: 90%;
+    max-width: 500px;
+    padding: 30px;
+    border-radius: 30px; /* Sudut sangat bulat khas karakter Loppy */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    border: 5px solid #FFF9E3; /* Border krem tipis */
+    text-align: center;
+}
+
+header h1 {
+    color: #FF8BA7;
+    margin-bottom: 5px;
+}
+
+.profile-pic img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid #FFD1DC;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    background-color: #B2E2F2;
+    display: inline-block;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    font-weight: bold;
+    color: #4A90A4;
+}
+
+h2 {
+    color: #FF8BA7;
+    font-size: 1.2em;
+    border-bottom: 2px dashed #FFD1DC;
+    display: inline-block;
+    margin-top: 25px;
+}
+
+.skills ul {
+    list-style: none;
+    padding: 0;
+}
+
+.skills li {
+    background: #FDF1F5;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+}
+
+.skills li:hover {
+    transform: scale(1.05);
+    background: #FFD1DC;
+}
+
+hr {
+    border: 0;
+    border-top: 2px dotted #FFD1DC;
+    margin: 20px 0;
+}
+
+.socials a {
+    text-decoration: none;
+    color: #FF8BA7;
+    font-weight: bold;
+}
+
+.socials a:hover {
+    color: #B2E2F2;
+}
+
+.copyright {
+    font-size: 0.7em;
+    margin-top: 20px;
+    opacity: 0.6;
+}
